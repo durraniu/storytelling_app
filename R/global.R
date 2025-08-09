@@ -19,7 +19,7 @@ create_experience <- function(user_prompt,
   all_images <- generate_images(image_prompts, style)
 
   if (narrate){
-    audios <- generate_audio(story$story, model = "google")
+    audios <- generate_audio(story$story, model = "cloudflare")
   } else {
     audios <- NULL
   }
